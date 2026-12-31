@@ -1,0 +1,59 @@
+
+/* Sulex design system: accessible category colors, shared by both languages. */
+:root{--sx-navy:#10284b;--sx-gold:#e4b65e;--sx-paper:#f7f4ed;--sx-ink:#20344b;--sx-line:#ded9ce;--sx-blue:#17628c;--sx-purple:#6942a1;--sx-teal:#08766e;--sx-amber:#a45519;--sx-indigo:#385c9c;--sx-rose:#963d68;--sx-green:#39664a;--sx-shadow:0 6px 18px #10284b14}
+
+html{scroll-behavior:smooth}
+body{background:var(--sx-paper);color:var(--sx-ink);font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Ethiopic",Arial,sans-serif}
+body > header{background:linear-gradient(115deg,#10284b,#174a66)!important;border-bottom:3px solid var(--sx-gold);color:#fff;box-shadow:0 3px 14px #10284b20}
+body > header nav{gap:8px 12px;align-items:center;flex-wrap:wrap}
+body > header nav > a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 11px;border-radius:10px;color:#fff!important;text-decoration:none;font-weight:650}
+body > header nav > a:hover{background:#ffffff20;text-decoration:none}
+body > header nav > a:last-child:not(:first-child){background:#fff1cf;color:var(--sx-navy)!important}
+body > header nav > strong{font-size:1.05rem;letter-spacing:.025em;color:#fff}
+body > main{width:min(100%,1120px);min-width:0}
+h1{color:var(--sx-navy);font-size:clamp(1.85rem,4.5vw,2.85rem);line-height:1.16;letter-spacing:-.025em}
+h2,h3{line-height:1.3}
+body > footer{max-width:none;background:var(--sx-navy);color:#e2eaf5;padding:26px 18px;border-top:3px solid var(--sx-gold);text-align:center;overflow-wrap:anywhere}
+body > footer a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+body > footer nav,body > footer div{justify-content:center}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c48323;outline-offset:3px}
+main img{max-width:100%;height:auto}
+main iframe{max-width:100%}
+input:not([type=radio]):not([type=checkbox]),select,textarea{min-height:44px;max-width:100%;border-radius:10px}
+button,[role=button]{cursor:pointer}
+@media(max-width:600px){body > header nav{gap:6px}body > header nav > a{min-height:40px;font-size:.88rem;padding:6px 9px}body > header nav > strong{flex-basis:100%}body > main{padding-inline:12px}body > footer{font-size:.89rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+body > main{max-width:1080px;padding-top:26px;padding-bottom:42px}
+section{background:#fff;border:1px solid var(--sx-line);border-radius:17px;box-shadow:var(--sx-shadow)}
+main > section:first-child{background:linear-gradient(145deg,#e7f2ed,#fffdf8)}
+h2{color:#08766e}
+main a{color:#155b82}
+main .menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+main .menu > a.tile{--tile-color:var(--sx-purple);display:flex;align-items:center;justify-content:center;text-align:center;min-height:120px;min-width:0;padding:18px 13px;background:var(--tile-color);color:white;border:1px solid #ffffff55;border-bottom:4px solid var(--sx-gold);border-radius:17px;text-decoration:none;box-shadow:var(--sx-shadow);font-weight:750;line-height:1.38;transition:transform .18s,box-shadow .18s}
+main .menu > a.tile:nth-child(6n+2){--tile-color:var(--sx-teal)}
+main .menu > a.tile:nth-child(6n+3){--tile-color:var(--sx-amber)}
+main .menu > a.tile:nth-child(6n+4){--tile-color:var(--sx-indigo)}
+main .menu > a.tile:nth-child(6n+5){--tile-color:var(--sx-rose)}
+main .menu > a.tile:nth-child(6n+6){--tile-color:var(--sx-green)}
+main .menu > a.tile:hover{transform:translateY(-2px);box-shadow:0 8px 20px #10284b25}
+main .cta,main button{background:var(--sx-teal);color:#fff;min-height:44px;font-weight:700}
+main section > nav > a[href^="#"]{background:var(--sx-indigo);color:#fff!important;border-radius:9px;padding:9px 12px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:650}
+main section > nav > a[href^="#"]:nth-child(3n+2){background:var(--sx-teal)}
+main section > nav > a[href^="#"]:nth-child(3n+3){background:var(--sx-purple)}
+main table th{background:var(--sx-navy);color:#fff}
+main table tr:nth-child(even) td{background:#f4f7fb}
+@media(max-width:760px){main .menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}main .menu > a.tile{min-height:112px;padding:12px 9px;font-size:.94rem}section{padding:16px}main > section:first-child{padding:16px}}
+@media(max-width:380px){main .menu > a.tile{font-size:.86rem;overflow-wrap:anywhere}}
+
+/* Semantic colors follow the destination, regardless of language or order. */
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="amharic"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="amxaariga"]{--tile-color:var(--sx-teal)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="computer"]{--tile-color:var(--sx-indigo)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="exam"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="diyaarinta"]{--tile-color:var(--sx-purple)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="grade11"]{--tile-color:var(--sx-amber)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="grade12"]{--tile-color:var(--sx-indigo)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="taariikh"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="adwa"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="presidents"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="leaders"]{--tile-color:var(--sx-blue)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="research"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="essay"]{--tile-color:var(--sx-amber)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="caadada"],main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="blog"]{--tile-color:var(--sx-green)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="online-market"]{--tile-color:var(--sx-blue)}
+main :is(.cards > a,.menu > .tile,.grid > a.tile,.button,.cta)[href*="shop-en"],.menu > .tile.shop{--tile-color:var(--sx-rose)}
